@@ -1,0 +1,186 @@
+{
+  "affordable": {
+    "mask": 32,
+    "sensor_nodes": [
+      7
+    ],
+    "cost": 4,
+    "coverage": 4,
+    "worst_coverage": 0,
+    "uncovered_nodes": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "failure_cases": [
+      {
+        "failed_node": 7,
+        "remaining_coverage": 0,
+        "lost_nodes": [
+          1,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "compromise": {
+    "mask": 16834,
+    "sensor_nodes": [
+      1,
+      8,
+      11,
+      12,
+      22
+    ],
+    "cost": 35,
+    "coverage": 19,
+    "worst_coverage": 15,
+    "uncovered_nodes": [
+      3,
+      4,
+      15,
+      19,
+      20
+    ],
+    "failure_cases": [
+      {
+        "failed_node": 1,
+        "remaining_coverage": 16,
+        "lost_nodes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "failed_node": 8,
+        "remaining_coverage": 16,
+        "lost_nodes": [
+          8,
+          9,
+          14
+        ]
+      },
+      {
+        "failed_node": 11,
+        "remaining_coverage": 15,
+        "lost_nodes": [
+          5,
+          10,
+          11,
+          17
+        ]
+      },
+      {
+        "failed_node": 12,
+        "remaining_coverage": 15,
+        "lost_nodes": [
+          6,
+          12,
+          13,
+          18
+        ]
+      },
+      {
+        "failed_node": 22,
+        "remaining_coverage": 15,
+        "lost_nodes": [
+          16,
+          21,
+          22,
+          23
+        ]
+      }
+    ]
+  },
+  "resilient": {
+    "mask": 21894,
+    "sensor_nodes": [
+      1,
+      4,
+      11,
+      12,
+      14,
+      20,
+      22
+    ],
+    "cost": 73,
+    "coverage": 24,
+    "worst_coverage": 22,
+    "uncovered_nodes": [],
+    "failure_cases": [
+      {
+        "failed_node": 1,
+        "remaining_coverage": 22,
+        "lost_nodes": [
+          0,
+          1
+        ]
+      },
+      {
+        "failed_node": 4,
+        "remaining_coverage": 22,
+        "lost_nodes": [
+          3,
+          4
+        ]
+      },
+      {
+        "failed_node": 11,
+        "remaining_coverage": 22,
+        "lost_nodes": [
+          10,
+          17
+        ]
+      },
+      {
+        "failed_node": 12,
+        "remaining_coverage": 22,
+        "lost_nodes": [
+          6,
+          18
+        ]
+      },
+      {
+        "failed_node": 14,
+        "remaining_coverage": 22,
+        "lost_nodes": [
+          8,
+          15
+        ]
+      },
+      {
+        "failed_node": 20,
+        "remaining_coverage": 24,
+        "lost_nodes": []
+      },
+      {
+        "failed_node": 22,
+        "remaining_coverage": 22,
+        "lost_nodes": [
+          22,
+          23
+        ]
+      }
+    ]
+  }
+}
